@@ -21,19 +21,19 @@
 
 ```typescript
 const rahul = {
-  location: "Bangalore, India 🇮🇳",
-  role: "Full Stack Developer",
-  experience: "1+ years",
-  education: "B.E. in Computer Science @ VTU",
-  currentFocus: ["AI/ML", "Web3", "Scalable Systems"],
+  location: "Delhi, India",
+  role: "Senior Full Stack Developer",
+  experience: "2+ years",
+  education: "B.E. in Computer Science",
+  currentFocus: ["AI/ML", "Web3", "Distributed Systems"],
   funFact: "I'm a huge coffee lover"
 };
 ```
 
-- Currently building scalable products & contributing to open source
+- Currently teaching web dev and system design to 1000+ folks.
 - Featured on [Harkirat Singh's Podcast](https://youtu.be/SweexyXMYYc)
-- Exploring **Transformers**, **web3 (solana)**, and **distributed architectures**
-- Ask me about **TypeScript, Python, Rust, Next.js, System Design, DevOps**
+- Exploring **Transformers**, **Inference**, **AI Agents**, **Evals** and **distributed architectures**
+- Ask me about **Full Stack, Databases, System Design, DevOps, Applied AI**
 - Reach me at **rahul.mymail1@gmail.com**
 
 ---
@@ -53,9 +53,10 @@ const rahul = {
 
 | Company | Role | Duration | Tech |
 |---------|------|----------|------|
-| **CaseBase** | Full Stack Dev | Jun 2025 - Mar 2025 | RAG, MERN, WebSocket, TypeScript |
+| **100xSchool** | Instructor | Sep 2025 - current | MERN, TS, AWS, IAC, System Design, Applied AI |
+| **CaseBase** | Full Stack Dev | Jun 2025 - Mar 2026 | RAG, MERN, WebSocket, TypeScript |
 | **QuickSaaS** | Product Lead | Jan 2025 - Jun 2025 | Next.js, AWS, Multi-tenant SaaS |
-| **100xDevs** | Full Stack Developer | Aug 2024 - Jan 2025 | K8s, RabbitMQ, Puppeteer |
+| **Freelance** | Full Stack Developer | Aug 2024 - Jan 2025 | K8s, RabbitMQ, Puppeteer |
 
 ---
 
